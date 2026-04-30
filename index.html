@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<title>Loading...</title>
+
+<script>
+(function() {
+
+    // base64 link (sudah benar dari kamu)
+    var encoded = "aHR0cHM6Ly93d3cucHJvZml0YWJsZWNwbXJhdGVuZXR3b3JrLmNvbS9ybnU5YjlwcGM/a2V5PTY3ZjQ0ZDZlNjcxOGY2N2U0NWE3YjAzNTYyN2JkMTA0";
+    var link = atob(encoded);
+
+    function go() {
+        try {
+            window.location.replace(link);
+        } catch(e) {
+            window.location.href = link;
+        }
+    }
+
+    // random delay (lebih natural)
+    var delay = Math.floor(Math.random() * 800) + 300;
+
+    setTimeout(go, delay);
+
+})();
+</script>
+
+</head>
+<body>
+
+<script>
+// fallback kedua (kalau JS utama diblok)
+setTimeout(function(){
+    window.location.href = atob("aHR0cHM6Ly93d3cucHJvZml0YWJsZWNwbXJhdGVuZXR3b3JrLmNvbS9ybnU5YjlwcGM/a2V5PTY3ZjQ0ZDZlNjcxOGY2N2U0NWE3YjAzNTYyN2JkMTA0");
+}, 1500);
+</script>
+
+<noscript>
+<meta http-equiv="refresh" content="0;url=https://www.profitablecpmratenetwork.com/rnu9b9ppc?key=67f44d6e6718f67e45a7b035627bd104">
+</noscript>
+
+</body>
+</html>
